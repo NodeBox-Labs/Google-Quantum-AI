@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kvc"
+version = "0.1.0"
+description = "Verifiable Quantum Circuit Compilation"
+requires-python = ">=3.10"
+dependencies = [
+    "kickmix==1.0.0",
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+]
