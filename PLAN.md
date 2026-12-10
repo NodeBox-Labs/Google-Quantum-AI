@@ -14,3 +14,8 @@
 
 ## Phase 3: Repo Setup (Completed)
 - CI pipeline with pytest is working.
+
+## Phase 2.5: Advanced Optimization Passes
+- We have implemented HMR-based measurement uncomputation.
+- We have added a dirty ancilla allocator to reduce Q (qubit count).
+- We have implemented a peephole pass for gate cancellation.
