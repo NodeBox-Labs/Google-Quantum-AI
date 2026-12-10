@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: kvc
+Version: 0.1.0
+Summary: Verifiable Quantum Circuit Compilation
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: kickmix==1.0.0
+Requires-Dist: numpy==2.5.5
+Requires-Dist: scipy==1.18.1
+Dynamic: license-file
