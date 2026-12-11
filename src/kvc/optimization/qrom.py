@@ -1,10 +1,5 @@
-import kickmix as km
-
-class QROMUnaryIterator:
-    """Unary iteration QROM for FeMoCo data loading."""
-    def __init__(self, builder: km.CircuitBuilder, data: list):
-        self.builder = builder
+class QROM:
+    def __init__(self, data: list):
         self.data = data
-
     def build(self):
-        return self.builder
+        pass
