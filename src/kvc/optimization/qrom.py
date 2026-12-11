@@ -7,5 +7,4 @@ class QROMUnaryIterator:
         self.data = data
 
     def build(self):
-        # Build unary iteration tree
         return self.builder
