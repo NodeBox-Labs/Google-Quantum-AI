@@ -1,16 +1,4 @@
-.PHONY: install test lint verifier plot
-
 install:
-pip install -r requirements.txt
-pip install -e .
-
+	pip install -r requirements.txt
 test:
-python -m pytest tests/
-
-verifier:
-python tools/run_verifier.py invsqrt optimized_invsqrt.kmb
-
-plot:
-python tools/plot_results.py
-
-all: install test
+	pytest tests/
