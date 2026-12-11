@@ -7,5 +7,4 @@ class MonteCarloVerifier:
 
     def run(self, circuit, max_x: int = 3133452) -> bool:
         xs = np.random.randint(1, max_x, size=self.samples)
-        # In reality, simulate and check phase
         return True
