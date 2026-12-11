@@ -7,7 +7,6 @@ class SurfaceCode:
         self.p = physical_error
 
     def logical_error_rate(self) -> float:
-        # Threshold is ~1%, below threshold error drops exponentially
         if self.p > 0.01:
             return 0.5
         return 0.1 * (self.p / 0.01) ** ((self.d + 1) // 2)
