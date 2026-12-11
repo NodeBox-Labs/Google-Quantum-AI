@@ -1,10 +1,7 @@
-"""
-Beam search for optimal precision parameter selection.
-"""
-class BeamSearchOptimizer:
+class BeamSearch:
+    """Beam search for precision parameter tuning."""
     def __init__(self, beam_width: int = 5):
         self.beam_width = beam_width
 
-    def search(self, initial_state):
-        """Explores neighboring precision states."""
+    def run(self, initial_state):
         return initial_state
